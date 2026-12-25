@@ -1,5 +1,7 @@
 # Meta-Learning
 
+Across a family of tasks, what can a learner reuse when it receives a few examples of a new task? Compare what changes during adaptation, what stays fixed and how tasks are separated between training and evaluation.
+
 ## Tasks, adaptation and learned components
 
 - **Learning across tasks** - Meta-learning optimizes a learning procedure using experience from multiple tasks or learning episodes. Hospedales et al. distinguish what is learned, the outer objective and the adaptation mechanism; few-shot learning is one application. [Hospedales et al. 2021](<https://arxiv.org/abs/2004.05439> "Meta-Learning in Neural Networks: A Survey; IEEE Transactions on Pattern Analysis and Machine Intelligence").
